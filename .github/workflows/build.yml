@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Install Hatch
-        uses: pypa/hatch@f647ed70d49adb885f53a27d1c7f5bdaeacf2c60
+        uses: pypa/hatch@1c37a87f6963361f9d6829f5cf11ad717a0e1f87
         with:
           version: "1.18.0"
 
